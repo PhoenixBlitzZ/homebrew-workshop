@@ -1,0 +1,1 @@
+Temporary permission check for the Homebrew Workshop deployment. This file will be removed if the upload succeeds.
