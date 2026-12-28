@@ -1,0 +1,19 @@
+{
+  "id": "./",
+  "name": "Homebrew Workshop",
+  "short_name": "Homebrew",
+  "description": "Offline-capable guided D&D 5e (2014) homebrew design notebook.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#171a20",
+  "theme_color": "#242832",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
